@@ -1,0 +1,19 @@
+{
+  "id": "overview",
+  "path": "overview.jpg",
+  "image_size": [
+    320,
+    256
+  ],
+  "element_ids": [
+    "d1",
+    "d2",
+    "d3",
+    "d4",
+    "d5"
+  ],
+  "displayed_element_ids": [
+    "d1",
+    "d5"
+  ]
+}

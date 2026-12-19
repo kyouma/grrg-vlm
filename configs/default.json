@@ -1,0 +1,11 @@
+{
+  "rules": "rules.json",
+  "input": "input.json",
+  "checkpoint": "../models/medgemma-cxr",
+  "seed": 0,
+  "max_new_tokens": 768,
+  "max_model_len": 2048,
+  "kv_cache_gb": 4,
+  "keep": 0.125,
+  "add": 0.5
+}

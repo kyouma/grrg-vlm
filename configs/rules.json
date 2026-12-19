@@ -1,0 +1,386 @@
+{
+  "categories": [
+    {
+      "id": "pleural_effusion",
+      "name": "Плевральный выпот",
+      "group": "lung",
+      "region": "pleura",
+      "patterns": [
+        "(?<!pericardial )effusion",
+        "hydrothorax",
+        "pleural fluid",
+        "costophrenic.*(blunt|obliterat|pinch|effac)",
+        "(blunt|obliterat|pinch|effac)\\w*.*costophrenic"
+      ]
+    },
+    {
+      "id": "consolidation",
+      "name": "Инфильтрация (консолидация) лёгочной ткани",
+      "group": "lung",
+      "region": "lung",
+      "patterns": [
+        "consolidat",
+        "alveolar",
+        "(?<!interstitial )infiltrat",
+        "air ?bronchogram",
+        "abscess",
+        "cavit",
+        "airspace",
+        "increas\\w* (in )?(radio)?(density|opacit)",
+        "densit\\w* increas",
+        "pneumoni",
+        "(?<!nodular )(?<!round )\\bopacit"
+      ]
+    },
+    {
+      "id": "atelectasis",
+      "name": "Ателектаз",
+      "group": "lung",
+      "region": "lung",
+      "patterns": [
+        "atelecta",
+        "\\bcollapse"
+      ]
+    },
+    {
+      "id": "interstitial",
+      "name": "Интерстициальные изменения",
+      "group": "lung",
+      "region": "lung",
+      "patterns": [
+        "interstiti",
+        "reticul",
+        "ground[- ]?glass",
+        "honeycomb"
+      ]
+    },
+    {
+      "id": "nodule_mass",
+      "name": "Очаг / образование",
+      "group": "lung",
+      "region": "lung",
+      "patterns": [
+        "^(?!.*(pseudo-?nodul|nipple)).*(?<!without )(?<!no )(nodul|round (opacity|lesion|image))",
+        "(?<!without )(?<!no )\\bmass(es)?\\b",
+        "granulom"
+      ]
+    },
+    {
+      "id": "cardiomegaly",
+      "name": "Кардиомегалия (расширение тени сердца)",
+      "group": "non-lung",
+      "region": "heart",
+      "patterns": [
+        "cardiomegal",
+        "pericardial effusion",
+        "upper limit of normal",
+        "(enlarg|increas|prominen)\\w*.*(cardiothoracic|cardiomediastinal|cardiac|heart) (silhouette|shadow|size|index|ratio)",
+        "(enlarg|increas|prominen)\\w* (of the )?(cardiac|heart)\\b",
+        "\\bict\\b",
+        "(cardiothoracic|cardiomediastinal|cardiac|heart) (ratio|index|silhouette|shadow|size)\\b.*(increas|enlarg|large|upper|high|promin|borderline)"
+      ]
+    },
+    {
+      "id": "aortic_elongation",
+      "name": "Удлинение (развёрнутость) аорты",
+      "group": "non-lung",
+      "region": "aorta",
+      "patterns": [
+        "aort\\w*.*(elongat|ectasi|enlarg|dilat|tortuos|unfold|widen|promin)",
+        "(elongat|ectasi|enlarg|dilat|tortuos|unfold|widen|promin)\\w*.*aort",
+        "supra-?aortic"
+      ]
+    },
+    {
+      "id": "hiatal_hernia",
+      "name": "Грыжа пищеводного отверстия диафрагмы",
+      "group": "non-lung",
+      "region": "mediastinum",
+      "patterns": [
+        "hiat\\w* hernia",
+        "hernia"
+      ]
+    },
+    {
+      "id": "diaphragm_elevation",
+      "name": "Высокое стояние купола диафрагмы",
+      "group": "non-lung",
+      "region": "diaphragm",
+      "patterns": [
+        "(elevat|raised|high|ascen)\\w*.*diaphragm",
+        "diaphragm\\w*.*(elevat|raised|high)",
+        "eventration",
+        "lobulat\\w*.*diaphragm",
+        "diaphragm\\w*.*lobulat"
+      ]
+    },
+    {
+      "id": "pseudonodule",
+      "name": "Псевдоочаг (тень соска и др.)",
+      "group": "lung",
+      "target": false,
+      "region": "chest",
+      "patterns": [
+        "pseudonodul",
+        "nipple"
+      ]
+    },
+    {
+      "id": "emphysema",
+      "name": "Эмфизема / повышенная воздушность",
+      "group": "lung",
+      "target": false,
+      "region": "lung",
+      "patterns": [
+        "emphysem",
+        "hyperinfla",
+        "hyperexpan",
+        "air trapping",
+        "flatten\\w*.*diaphragm",
+        "\\bbull(a|ae|as|ous)\\b"
+      ]
+    },
+    {
+      "id": "pleural_thickening",
+      "name": "Утолщение плевры",
+      "group": "lung",
+      "target": false,
+      "region": "pleura",
+      "patterns": [
+        "pleural (thickening|plaque|cap|calcif)",
+        "apical (pleural )?(thickening|cap)",
+        "calcified pleura"
+      ]
+    },
+    {
+      "id": "pneumothorax",
+      "name": "Пневмоторакс",
+      "group": "lung",
+      "target": false,
+      "region": "pleura",
+      "patterns": [
+        "pneumothora"
+      ]
+    },
+    {
+      "id": "hilar_enlargement",
+      "name": "Изменение корня лёгкого",
+      "group": "lung",
+      "target": false,
+      "region": "hilum",
+      "patterns": [
+        "\\bhil(ar|um|i|a)\\b.*(enlarg|promin|congest|increas|dens)",
+        "(enlarg|promin|congest)\\w*.*\\bhil(ar|um|i|a)\\b",
+        "pulmonary arter\\w* (enlarg|dilat|promin)"
+      ]
+    },
+    {
+      "id": "atheromatosis",
+      "name": "Атероматоз аорты",
+      "group": "non-lung",
+      "target": false,
+      "region": "aorta",
+      "patterns": [
+        "atherom",
+        "aort\\w*.*calcif",
+        "calcif\\w*.*aort"
+      ]
+    },
+    {
+      "id": "scoliosis",
+      "name": "Сколиоз",
+      "group": "non-lung",
+      "target": false,
+      "region": "spine",
+      "patterns": [
+        "scolio"
+      ]
+    },
+    {
+      "id": "fracture",
+      "name": "Перелом / костная мозоль",
+      "group": "non-lung",
+      "target": false,
+      "region": "bones",
+      "patterns": [
+        "fractur",
+        "callus"
+      ]
+    },
+    {
+      "id": "device",
+      "name": "Медицинские устройства",
+      "group": "device",
+      "target": false,
+      "region": "chest",
+      "patterns": [
+        "pacemaker",
+        "defibrillat",
+        "\\bicd\\b",
+        "catheter",
+        "\\btubes?\\b",
+        "electrode",
+        "\\bleads?\\b",
+        "sternotomy",
+        "suture",
+        "prosthe",
+        "stent",
+        "\\bport\\b",
+        "reservoir",
+        "\\bdrain",
+        "device",
+        "\\bcables?\\b",
+        "\\bwires?\\b",
+        "clips?\\b",
+        "osteosynth",
+        "metal",
+        "valv\\w* (prosthe|replac)",
+        "(artificial|mechanical) .*valv",
+        "central (venous )?line"
+      ]
+    },
+    {
+      "id": "degenerative",
+      "name": "Дегенеративные изменения позвоночника",
+      "group": "non-lung",
+      "target": false,
+      "region": "spine",
+      "patterns": [
+        "kypho",
+        "spondyl",
+        "osteophyt",
+        "degenerat",
+        "osteopen",
+        "osteopor",
+        "vertebra"
+      ]
+    }
+  ],
+  "anatomy": {
+    "regions": {
+      "lung": "лёгкое",
+      "pleura": "плевральная полость",
+      "heart": "сердце",
+      "aorta": "аорта",
+      "mediastinum": "средостение",
+      "diaphragm": "купол диафрагмы",
+      "hilum": "корень лёгкого",
+      "spine": "позвоночник",
+      "bones": "костные структуры грудной клетки",
+      "chest": "грудная клетка"
+    },
+    "sided": [
+      "lung",
+      "pleura",
+      "diaphragm",
+      "hilum",
+      "bones",
+      "chest"
+    ],
+    "zoned": [
+      "lung",
+      "pleura"
+    ],
+    "sides": {
+      "right": "справа",
+      "left": "слева",
+      "bilateral": "с обеих сторон"
+    },
+    "zones": {
+      "upper": "верхняя зона",
+      "middle": "средняя зона",
+      "lower": "нижняя зона"
+    },
+    "side_words": {
+      "bilateral": "\\b(bilateral|both|bibasal)\\b",
+      "right": "\\bright\\b",
+      "left": "\\bleft\\b"
+    },
+    "zone_words": {
+      "upper": "\\b(upper|apical|apex|apices|superior)\\b",
+      "middle": "\\b(middle|mid|lingula\\w*|perihilar|parahilar)\\b",
+      "lower": "\\b(lower|basal|bases?|bibasal|inferior|costophrenic)\\b"
+    },
+    "zone_bounds": [
+      0.35,
+      0.55
+    ]
+  },
+  "report": {
+    "negation": "^\\s*(no|without|absence of|not)\\b|\\bthere (is|are) no\\b|\\b(do|does) not (appreciate|see|observe|identify)|\\bnot (seen|observed|identified|appreciated)\\b|\\bno (evidence|signs?) of\\b|without (pathological|clinical) significance",
+    "normal_patterns": [
+      "\\bnormal\\b",
+      "unremarkable",
+      "no (significant|relevant|acute|pathologic)",
+      "within normal limits"
+    ],
+    "drop_normal_patterns": [
+      "\\b(previous|prior) (study|studies|exam\\w*|x-?rays?|radiograph\\w*|control)",
+      "\\b(compared|comparison) (to|with)\\b",
+      "\\d{1,2}/\\d{1,2}/\\d{2,4}"
+    ],
+    "normal_name": "Норма",
+    "normal_text": "Патологических изменений органов грудной клетки не выявлено.",
+    "normal_text_en": "No significant abnormalities.",
+    "normal_conclusion": "Без видимых патологических изменений органов грудной клетки.",
+    "other_name": "Прочие изменения",
+    "other_region": "chest",
+    "conclusion_other": "Прочие изменения: {items}.",
+    "glossary": {
+      "pleural effusion": "плевральный выпот",
+      "right pleural effusion": "плевральный выпот справа",
+      "left pleural effusion": "плевральный выпот слева",
+      "hemithorax": "гемиторакс",
+      "costophrenic angle blunting": "сглаженность реберно-диафрагмального синуса",
+      "costophrenic angle": "реберно-диафрагмальный синус",
+      "consolidation": "консолидация",
+      "alveolar pattern": "альвеолярная инфильтрация",
+      "infiltrate": "инфильтрат",
+      "increased density": "участок повышенной плотности",
+      "air bronchogram": "воздушная бронхограмма",
+      "atelectasis": "ателектаз",
+      "laminar atelectasis": "дисковидный ателектаз",
+      "interstitial pattern": "интерстициальные изменения",
+      "reticular interstitial pattern": "ретикулярные интерстициальные изменения",
+      "ground glass pattern": "изменения по типу «матового стекла»",
+      "cardiomegaly": "кардиомегалия",
+      "cardiothoracic ratio": "кардиоторакальный индекс",
+      "upper limit of normal": "верхняя граница нормы",
+      "aortic elongation": "удлинение аорты",
+      "aortic button enlargement": "расширение дуги аорты",
+      "aortic atheromatosis": "атероматоз аорты",
+      "hiatal hernia": "грыжа пищеводного отверстия диафрагмы",
+      "hemidiaphragm elevation": "высокое стояние купола диафрагмы",
+      "nodule": "очаг",
+      "mass": "образование",
+      "calcified granuloma": "кальцинированная гранулёма",
+      "hilar enlargement": "расширение корня лёгкого",
+      "pleural thickening": "утолщение плевры",
+      "apical pleural thickening": "утолщение плевры в области верхушки",
+      "emphysema": "эмфизема",
+      "hyperinflated lung": "повышенная воздушность лёгких",
+      "air trapping": "признаки «воздушных ловушек»",
+      "nipple shadow": "тень соска",
+      "pseudonodule": "псевдоочаг",
+      "fibrotic band": "фиброзный тяж",
+      "pneumothorax": "пневмоторакс",
+      "scoliosis": "сколиоз",
+      "dorsal scoliosis": "сколиоз грудного отдела позвоночника",
+      "dorsal spine": "грудной отдел позвоночника",
+      "axial column": "позвоночник",
+      "kyphosis": "кифоз",
+      "rib fracture": "перелом ребра",
+      "callus rib fracture": "консолидированный перелом ребра (костная мозоль)",
+      "pacemaker": "электрокардиостимулятор",
+      "central venous catheter": "центральный венозный катетер",
+      "endotracheal tube": "эндотрахеальная трубка",
+      "nasogastric tube": "назогастральный зонд",
+      "sternotomy": "состояние после стернотомии",
+      "chronic changes": "хронические изменения",
+      "vascular redistribution": "перераспределение лёгочного кровотока",
+      "bilateral": "двусторонний",
+      "basal": "в базальных отделах",
+      "apical": "в верхушечных отделах"
+    }
+  }
+}

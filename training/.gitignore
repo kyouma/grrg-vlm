@@ -1,0 +1,12 @@
+.venvs/
+cache/
+.relabel-cache/
+models/
+data/
+datasets/
+work/
+outputs/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.log

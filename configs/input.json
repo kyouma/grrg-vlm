@@ -1,0 +1,18 @@
+{
+  "min_side": 256,
+  "allowed_modalities": [
+    "CR",
+    "DX"
+  ],
+  "allowed_views": [
+    "PA",
+    "AP"
+  ],
+  "allowed_body_parts": [
+    "CHEST",
+    "THORAX",
+    "LUNG",
+    "LUNGS"
+  ],
+  "dicom_voi_lut": false
+}

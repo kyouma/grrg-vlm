@@ -1,0 +1,465 @@
+{
+  "categories": [
+    {
+      "id": "NSG tube",
+      "name": "NSG tube",
+      "group": "other",
+      "target": true,
+      "region": "chest",
+      "patterns": [
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:nasogastric|nsg|ng)).*(?:naso[- ]?(gastric|enteric|gastro))",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:nasogastric|nsg|ng)).*(?:\\b(nsg|ng)\\b.{0,12}(tube|sond))"
+      ]
+    },
+    {
+      "id": "alveolar pattern",
+      "name": "alveolar pattern",
+      "group": "other",
+      "target": true,
+      "region": "lung",
+      "patterns": [
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:alveol\\w*|consolidat\\w*|infiltrat\\w*|pneumoni\\w*|airspace\\w*|abscess\\w*|cavit\\w*)).*(?:alveol)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:alveol\\w*|consolidat\\w*|infiltrat\\w*|pneumoni\\w*|airspace\\w*|abscess\\w*|cavit\\w*)).*(?:consolidat)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:alveol\\w*|consolidat\\w*|infiltrat\\w*|pneumoni\\w*|airspace\\w*|abscess\\w*|cavit\\w*)).*(?:air[ -]?bronchogram)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:alveol\\w*|consolidat\\w*|infiltrat\\w*|pneumoni\\w*|airspace\\w*|abscess\\w*|cavit\\w*)).*(?:air[ -]?space)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:alveol\\w*|consolidat\\w*|infiltrat\\w*|pneumoni\\w*|airspace\\w*|abscess\\w*|cavit\\w*)).*(?:\\babscess)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:alveol\\w*|consolidat\\w*|infiltrat\\w*|pneumoni\\w*|airspace\\w*|abscess\\w*|cavit\\w*)).*(?:\\bcavit)"
+      ]
+    },
+    {
+      "id": "aortic atheromatosis",
+      "name": "aortic atheromatosis",
+      "group": "other",
+      "target": true,
+      "region": "aorta",
+      "patterns": [
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:atherom\\w*|aortic calcif\\w*)).*(?:atherom)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:atherom\\w*|aortic calcif\\w*)).*(?:aort\\w*.*calcif)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:atherom\\w*|aortic calcif\\w*)).*(?:calcif\\w*.*aort)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:atherom\\w*|aortic calcif\\w*)).*(?:aort\\w*.*calcium)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:atherom\\w*|aortic calcif\\w*)).*(?:calcif\\w*.{0,30}\\barch\\b)"
+      ]
+    },
+    {
+      "id": "aortic elongation",
+      "name": "aortic elongation",
+      "group": "other",
+      "target": true,
+      "region": "aorta",
+      "patterns": [
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:aortic (elongat\\w*|enlarg\\w*|dilat\\w*))).*(?:aort\\w*.*(elongat|ectasi|enlarg|dilat|tortuos|unfold|widen|promin))",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:aortic (elongat\\w*|enlarg\\w*|dilat\\w*))).*(?:(elongat|ectasi|enlarg|dilat|tortuos|unfold|widen|promin)\\w*.*aort)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:aortic (elongat\\w*|enlarg\\w*|dilat\\w*))).*(?:supra-?aortic)"
+      ]
+    },
+    {
+      "id": "atelectasis",
+      "name": "atelectasis",
+      "group": "other",
+      "target": true,
+      "region": "lung",
+      "patterns": [
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:atelecta\\w*|collapse\\w*)).*(?:atelecta)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:atelecta\\w*|collapse\\w*)).*(?:\\bcollapse)"
+      ]
+    },
+    {
+      "id": "bronchiectasis",
+      "name": "bronchiectasis",
+      "group": "other",
+      "target": true,
+      "region": "lung",
+      "patterns": [
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:bronchiect\\w*)).*(?:bronchiect)"
+      ]
+    },
+    {
+      "id": "cardiomegaly",
+      "name": "cardiomegaly",
+      "group": "other",
+      "target": true,
+      "region": "heart",
+      "patterns": [
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:cardiomegal\\w*|cardiac enlarg\\w*|heart enlarg\\w*)).*(?:cardiomegal)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:cardiomegal\\w*|cardiac enlarg\\w*|heart enlarg\\w*)).*(?:\\bict\\b)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:cardiomegal\\w*|cardiac enlarg\\w*|heart enlarg\\w*)).*(?:upper limit of normal)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:cardiomegal\\w*|cardiac enlarg\\w*|heart enlarg\\w*)).*(?:pericardial effusion)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:cardiomegal\\w*|cardiac enlarg\\w*|heart enlarg\\w*)).*(?:(enlarg|increas|prominen)\\w*.*(cardiothoracic|cardiomedi?astinal|cardiac|heart) (silhouette|shadow|size|index|ratio))",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:cardiomegal\\w*|cardiac enlarg\\w*|heart enlarg\\w*)).*(?:(enlarg|increas|prominen)\\w* (of the )?(cardiac|heart)\\b)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:cardiomegal\\w*|cardiac enlarg\\w*|heart enlarg\\w*)).*(?:(cardiothoracic|cardiomedi?astinal|cardiac|heart) (ratio|index|silhouette|shadow|size)\\b.*(increas|enlarg|upper|high|promin|borderline))",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:cardiomegal\\w*|cardiac enlarg\\w*|heart enlarg\\w*)).*(?:(cardiothoracic|cardiomedi?astinal|cardiac|heart) (index|ratio|silhouette|size).{0,25}at the limit)"
+      ]
+    },
+    {
+      "id": "central venous catheter",
+      "name": "central venous catheter",
+      "group": "other",
+      "target": true,
+      "region": "chest",
+      "patterns": [
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:catheter\\w*|central (venous )?line)).*(?:central (venous )?(cath|line))",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:catheter\\w*|central (venous )?line)).*(?:(subclavian|jugular|venous).{0,25}(cath|line))",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:catheter\\w*|central (venous )?line)).*(?:\\b(cvc|picc)\\b)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:catheter\\w*|central (venous )?line)).*(?:port[ -]?a[ -]?cath)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:catheter\\w*|central (venous )?line)).*(?:central route)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:catheter\\w*|central (venous )?line)).*(?:catheter.*(jugular|subclavian|vena cava))",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:catheter\\w*|central (venous )?line)).*(?:(jugular|subclavian).{0,30}catheter)"
+      ]
+    },
+    {
+      "id": "electrical device",
+      "name": "electrical device",
+      "group": "other",
+      "target": true,
+      "region": "chest",
+      "patterns": [
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:pacemaker\\w*|defibrillat\\w*|electrode\\w*)).*(?:pacemaker)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:pacemaker\\w*|defibrillat\\w*|electrode\\w*)).*(?:defibrillat)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:pacemaker\\w*|defibrillat\\w*|electrode\\w*)).*(?:\\bicd\\b)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:pacemaker\\w*|defibrillat\\w*|electrode\\w*)).*(?:electrode)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:pacemaker\\w*|defibrillat\\w*|electrode\\w*)).*(?:\\bpacing\\b)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:pacemaker\\w*|defibrillat\\w*|electrode\\w*)).*(?:cardiac (stimul|device))",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:pacemaker\\w*|defibrillat\\w*|electrode\\w*)).*(?:\\b(single|dual)[ -]chamber\\b)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:pacemaker\\w*|defibrillat\\w*|electrode\\w*)).*(?:(electrical|electronic|stimulation) device)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:pacemaker\\w*|defibrillat\\w*|electrode\\w*)).*(?:(device|sensor).{0,30}(hemithorax|pectoral))"
+      ]
+    },
+    {
+      "id": "endotracheal tube",
+      "name": "endotracheal tube",
+      "group": "other",
+      "target": true,
+      "region": "chest",
+      "patterns": [
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:endotracheal|tracheostom\\w*|orotracheal)).*(?:endotracheal)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:endotracheal|tracheostom\\w*|orotracheal)).*(?:orotracheal)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:endotracheal|tracheostom\\w*|orotracheal)).*(?:tracheostom)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:endotracheal|tracheostom\\w*|orotracheal)).*(?:intubat)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:endotracheal|tracheostom\\w*|orotracheal)).*(?:tracheal (tube|cannula))"
+      ]
+    },
+    {
+      "id": "fracture",
+      "name": "fracture",
+      "group": "other",
+      "target": true,
+      "region": "bones",
+      "patterns": [
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:fractur\\w*|callus)).*(?:fractur)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:fractur\\w*|callus)).*(?:callus)"
+      ]
+    },
+    {
+      "id": "goiter",
+      "name": "goiter",
+      "group": "other",
+      "target": true,
+      "region": "mediastinum",
+      "patterns": [
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:goit\\w*|thyroid)).*(?:goit(er|re))",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:goit\\w*|thyroid)).*(?:thyromegal)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:goit\\w*|thyroid)).*(?:thyroid.{0,25}(enlarg|increas))",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:goit\\w*|thyroid)).*(?:(intrathoracic|retrosternal) thyroid)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:goit\\w*|thyroid)).*(?:\\bthyroid\\b)"
+      ]
+    },
+    {
+      "id": "hemidiaphragm elevation",
+      "name": "hemidiaphragm elevation",
+      "group": "other",
+      "target": true,
+      "region": "diaphragm",
+      "patterns": [
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:elevat\\w*|eventrat\\w*)).*(?:(elevat|raised|high|ascen)\\w*.*diaphragm)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:elevat\\w*|eventrat\\w*)).*(?:diaphragm\\w*.*(elevat|raised|high))",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:elevat\\w*|eventrat\\w*)).*(?:eventration)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:elevat\\w*|eventrat\\w*)).*(?:lobulat\\w*.*diaphragm)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:elevat\\w*|eventrat\\w*)).*(?:diaphragm\\w*.*lobulat)"
+      ]
+    },
+    {
+      "id": "hiatal hernia",
+      "name": "hiatal hernia",
+      "group": "other",
+      "target": true,
+      "region": "mediastinum",
+      "patterns": [
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:hernia\\w*)).*(?:hiat\\w* hernia)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:hernia\\w*)).*(?:\\bhernia\\b)"
+      ]
+    },
+    {
+      "id": "hyperinflated lung",
+      "name": "hyperinflated lung",
+      "group": "other",
+      "target": true,
+      "region": "lung",
+      "patterns": [
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:air trapping|hyperinfla\\w*|emphysem\\w*)).*(?:emphysem)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:air trapping|hyperinfla\\w*|emphysem\\w*)).*(?:hyperinfla)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:air trapping|hyperinfla\\w*|emphysem\\w*)).*(?:hyperexpan)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:air trapping|hyperinfla\\w*|emphysem\\w*)).*(?:air trapping)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:air trapping|hyperinfla\\w*|emphysem\\w*)).*(?:flatten\\w*.*diaphragm)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:air trapping|hyperinfla\\w*|emphysem\\w*)).*(?:diaphragmatic flatten)"
+      ]
+    },
+    {
+      "id": "hypoexpansion",
+      "name": "hypoexpansion",
+      "group": "other",
+      "target": true,
+      "region": "lung",
+      "patterns": [
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:hypoexpan\\w*|hypoinfla\\w*|hypoventilat\\w*|volume loss)).*(?:hypoexpan)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:hypoexpan\\w*|hypoinfla\\w*|hypoventilat\\w*|volume loss)).*(?:hypoinfla)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:hypoexpan\\w*|hypoinfla\\w*|hypoventilat\\w*|volume loss)).*(?:underinfla)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:hypoexpan\\w*|hypoinfla\\w*|hypoventilat\\w*|volume loss)).*(?:low (lung|pulmonary) volume)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:hypoexpan\\w*|hypoinfla\\w*|hypoventilat\\w*|volume loss)).*(?:hypoventilat)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:hypoexpan\\w*|hypoinfla\\w*|hypoventilat\\w*|volume loss)).*(?:volume loss)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:hypoexpan\\w*|hypoinfla\\w*|hypoventilat\\w*|volume loss)).*(?:loss of.{0,20}volume)"
+      ]
+    },
+    {
+      "id": "interstitial pattern",
+      "name": "interstitial pattern",
+      "group": "other",
+      "target": true,
+      "region": "lung",
+      "patterns": [
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:interstiti\\w*|reticul\\w*|ground glass)).*(?:interstiti)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:interstiti\\w*|reticul\\w*|ground glass)).*(?:reticul)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:interstiti\\w*|reticul\\w*|ground glass)).*(?:ground[- ]?glass)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:interstiti\\w*|reticul\\w*|ground glass)).*(?:honeycomb)"
+      ]
+    },
+    {
+      "id": "nodule",
+      "name": "nodule",
+      "group": "other",
+      "target": true,
+      "region": "lung",
+      "patterns": [
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:nodul\\w*|mass(?:es)?|granulom\\w*|pseudonodul\\w*)).*(?:(?<!reticulo)(?<!reticulo-)nodul)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:nodul\\w*|mass(?:es)?|granulom\\w*|pseudonodul\\w*)).*(?:^(?!.*(?:mediastinal.{0,20}\\bmass|\\bmass.{0,35}mediastin)).*\\bmass(es)?\\b)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:nodul\\w*|mass(?:es)?|granulom\\w*|pseudonodul\\w*)).*(?:granulom)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:nodul\\w*|mass(?:es)?|granulom\\w*|pseudonodul\\w*)).*(?:nipple)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:nodul\\w*|mass(?:es)?|granulom\\w*|pseudonodul\\w*)).*(?:\\bmiliary\\b)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:nodul\\w*|mass(?:es)?|granulom\\w*|pseudonodul\\w*)).*(?:end[- ]on.{0,15}(vessel|vascular))",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:nodul\\w*|mass(?:es)?|granulom\\w*|pseudonodul\\w*)).*(?:vessel.{0,15}end[- ]on)"
+      ]
+    },
+    {
+      "id": "osteopenia",
+      "name": "osteopenia",
+      "group": "other",
+      "target": true,
+      "region": "bones",
+      "patterns": [
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:osteopen\\w*|osteopor\\w*|deminerali\\w*)).*(?:osteopen)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:osteopen\\w*|osteopor\\w*|deminerali\\w*)).*(?:osteopor)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:osteopen\\w*|osteopor\\w*|deminerali\\w*)).*(?:deminerali)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:osteopen\\w*|osteopor\\w*|deminerali\\w*)).*(?:bone rarefact)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:osteopen\\w*|osteopor\\w*|deminerali\\w*)).*(?:decreas\\w* bone density)"
+      ]
+    },
+    {
+      "id": "pleural effusion",
+      "name": "pleural effusion",
+      "group": "other",
+      "target": true,
+      "region": "pleura",
+      "patterns": [
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:effusion\\w*|blunt\\w*|hydrothorax)).*(?:(?<!pericardial )effusion)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:effusion\\w*|blunt\\w*|hydrothorax)).*(?:hydrothorax)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:effusion\\w*|blunt\\w*|hydrothorax)).*(?:pleural fluid)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:effusion\\w*|blunt\\w*|hydrothorax)).*(?:costophrenic.*(blunt|obliterat|pinch|effac))",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:effusion\\w*|blunt\\w*|hydrothorax)).*(?:(blunt|obliterat|pinch|effac)\\w*.*costophrenic)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:effusion\\w*|blunt\\w*|hydrothorax)).*(?:(minor|interlobar) fissure.*thicken)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:effusion\\w*|blunt\\w*|hydrothorax)).*(?:thicken\\w*.{0,25}(minor|interlobar) fissure)"
+      ]
+    },
+    {
+      "id": "pleural thickening",
+      "name": "pleural thickening",
+      "group": "other",
+      "target": true,
+      "region": "pleura",
+      "patterns": [
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:pleural thicken\\w*|pleuroparenchymal thicken\\w*)).*(?:pleural (thickening|plaque|cap|calcif))",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:pleural thicken\\w*|pleuroparenchymal thicken\\w*)).*(?:apical (pleural )?(thickening|cap))",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:pleural thicken\\w*|pleuroparenchymal thicken\\w*)).*(?:calcified pleura)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:pleural thicken\\w*|pleuroparenchymal thicken\\w*)).*(?:fibrothorax)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:pleural thicken\\w*|pleuroparenchymal thicken\\w*)).*(?:pleuroparenchymal thicken)"
+      ]
+    },
+    {
+      "id": "scoliosis",
+      "name": "scoliosis",
+      "group": "other",
+      "target": true,
+      "region": "spine",
+      "patterns": [
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:scolio\\w*)).*(?:scolio)"
+      ]
+    },
+    {
+      "id": "vascular hilar enlargement",
+      "name": "vascular hilar enlargement",
+      "group": "other",
+      "target": true,
+      "region": "hilum",
+      "patterns": [
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:hilar enlarg\\w*|enlarg\\w* hila)).*(?:\\bhil(ar|um|i|a)\\b.*(enlarg|promin|congest|increas|dens))",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:hilar enlarg\\w*|enlarg\\w* hila)).*(?:(enlarg|promin|congest)\\w*.*\\bhil(ar|um|i|a)\\b)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:hilar enlarg\\w*|enlarg\\w* hila)).*(?:pulmonary arter\\w* (enlarg|dilat|promin))",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:hilar enlarg\\w*|enlarg\\w* hila)).*(?:\\bhil(ar|um|i|a)\\b.*vascular)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:hilar enlarg\\w*|enlarg\\w* hila)).*(?:vascular.*\\bhil(ar|um|i|a)\\b)"
+      ]
+    },
+    {
+      "id": "vertebral degenerative changes",
+      "name": "vertebral degenerative changes",
+      "group": "other",
+      "target": true,
+      "region": "spine",
+      "patterns": [
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:degenerat\\w*|spondyl\\w*|osteophyt\\w*)).*(?:spondyl)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:degenerat\\w*|spondyl\\w*|osteophyt\\w*)).*(?:osteophyt)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:degenerat\\w*|spondyl\\w*|osteophyt\\w*)).*(?:^(?!.*(?:acromio|glenohumeral|shoulder|non[- ]axial|sternoclavic)).*degenerat)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:degenerat\\w*|spondyl\\w*|osteophyt\\w*)).*(?:^(?!.*(?:acromio|glenohumeral|shoulder|non[- ]axial|sternoclavic)).*mechanical changes)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:degenerat\\w*|spondyl\\w*|osteophyt\\w*)).*(?:(anterior )?wedging)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:degenerat\\w*|spondyl\\w*|osteophyt\\w*)).*(?:wedge.{0,25}vertebr)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:degenerat\\w*|spondyl\\w*|osteophyt\\w*)).*(?:anterior compression)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:degenerat\\w*|spondyl\\w*|osteophyt\\w*)).*(?:compress\\w*.{0,25}vertebr)",
+        "^(?!.*\\b(?:no|without|absence of)\\b(?:\\s+(?!but\\b|however\\b|with\\b|and\\b)[a-z-]+){0,4}\\s+(?:degenerat\\w*|spondyl\\w*|osteophyt\\w*)).*(?:vertebr\\w*.{0,25}compress)"
+      ]
+    }
+  ],
+  "anatomy": {
+    "regions": {
+      "lung": "лёгкое",
+      "pleura": "плевральная полость",
+      "heart": "сердце",
+      "aorta": "аорта",
+      "mediastinum": "средостение",
+      "diaphragm": "купол диафрагмы",
+      "hilum": "корень лёгкого",
+      "spine": "позвоночник",
+      "bones": "костные структуры грудной клетки",
+      "chest": "грудная клетка"
+    },
+    "sided": [
+      "lung",
+      "pleura",
+      "diaphragm",
+      "hilum",
+      "bones",
+      "chest"
+    ],
+    "zoned": [
+      "lung",
+      "pleura"
+    ],
+    "sides": {
+      "right": "справа",
+      "left": "слева",
+      "bilateral": "с обеих сторон"
+    },
+    "zones": {
+      "upper": "верхняя зона",
+      "middle": "средняя зона",
+      "lower": "нижняя зона"
+    },
+    "side_words": {
+      "bilateral": "\\b(bilateral|both|bibasal)\\b",
+      "right": "\\bright\\b",
+      "left": "\\bleft\\b"
+    },
+    "zone_words": {
+      "upper": "\\b(upper|apical|apex|apices|superior)\\b",
+      "middle": "\\b(middle|mid|lingula\\w*|perihilar|parahilar)\\b",
+      "lower": "\\b(lower|basal|bases?|bibasal|inferior|costophrenic)\\b"
+    },
+    "zone_bounds": [
+      0.35,
+      0.55
+    ]
+  },
+  "report": {
+    "negation": "^\\s*(no|without|absence of|not)\\b|\\bthere (is|are) no\\b|\\b(do|does) not (appreciate|see|observe|identify)|\\bnot (seen|observed|identified|appreciated)\\b|\\bno (evidence|signs?) of\\b|without (pathological|clinical) significance",
+    "normal_patterns": [
+      "\\bnormal\\b",
+      "unremarkable",
+      "no (significant|relevant|acute|pathologic)",
+      "within normal limits"
+    ],
+    "drop_normal_patterns": [
+      "\\b(previous|prior) (study|studies|exam\\w*|x-?rays?|radiograph\\w*|control)",
+      "\\b(compared|comparison) (to|with)\\b",
+      "\\d{1,2}/\\d{1,2}/\\d{2,4}"
+    ],
+    "normal_name": "Норма",
+    "normal_text": "Патологических изменений органов грудной клетки не выявлено.",
+    "normal_text_en": "No significant abnormalities.",
+    "normal_conclusion": "Без видимых патологических изменений органов грудной клетки.",
+    "other_name": "Прочие изменения",
+    "other_region": "chest",
+    "conclusion_other": "Прочие изменения: {items}.",
+    "glossary": {
+      "pleural effusion": "плевральный выпот",
+      "right pleural effusion": "плевральный выпот справа",
+      "left pleural effusion": "плевральный выпот слева",
+      "hemithorax": "гемиторакс",
+      "costophrenic angle blunting": "сглаженность реберно-диафрагмального синуса",
+      "costophrenic angle": "реберно-диафрагмальный синус",
+      "consolidation": "консолидация",
+      "alveolar pattern": "альвеолярная инфильтрация",
+      "infiltrate": "инфильтрат",
+      "increased density": "участок повышенной плотности",
+      "air bronchogram": "воздушная бронхограмма",
+      "atelectasis": "ателектаз",
+      "laminar atelectasis": "дисковидный ателектаз",
+      "interstitial pattern": "интерстициальные изменения",
+      "reticular interstitial pattern": "ретикулярные интерстициальные изменения",
+      "ground glass pattern": "изменения по типу «матового стекла»",
+      "cardiomegaly": "кардиомегалия",
+      "cardiothoracic ratio": "кардиоторакальный индекс",
+      "upper limit of normal": "верхняя граница нормы",
+      "aortic elongation": "удлинение аорты",
+      "aortic button enlargement": "расширение дуги аорты",
+      "aortic atheromatosis": "атероматоз аорты",
+      "hiatal hernia": "грыжа пищеводного отверстия диафрагмы",
+      "hemidiaphragm elevation": "высокое стояние купола диафрагмы",
+      "nodule": "очаг",
+      "mass": "образование",
+      "calcified granuloma": "кальцинированная гранулёма",
+      "hilar enlargement": "расширение корня лёгкого",
+      "pleural thickening": "утолщение плевры",
+      "apical pleural thickening": "утолщение плевры в области верхушки",
+      "emphysema": "эмфизема",
+      "hyperinflated lung": "повышенная воздушность лёгких",
+      "air trapping": "признаки «воздушных ловушек»",
+      "nipple shadow": "тень соска",
+      "pseudonodule": "псевдоочаг",
+      "fibrotic band": "фиброзный тяж",
+      "pneumothorax": "пневмоторакс",
+      "scoliosis": "сколиоз",
+      "dorsal scoliosis": "сколиоз грудного отдела позвоночника",
+      "dorsal spine": "грудной отдел позвоночника",
+      "axial column": "позвоночник",
+      "kyphosis": "кифоз",
+      "rib fracture": "перелом ребра",
+      "callus rib fracture": "консолидированный перелом ребра (костная мозоль)",
+      "pacemaker": "электрокардиостимулятор",
+      "central venous catheter": "центральный венозный катетер",
+      "endotracheal tube": "эндотрахеальная трубка",
+      "nasogastric tube": "назогастральный зонд",
+      "sternotomy": "состояние после стернотомии",
+      "chronic changes": "хронические изменения",
+      "vascular redistribution": "перераспределение лёгочного кровотока",
+      "bilateral": "двусторонний",
+      "basal": "в базальных отделах",
+      "apical": "в верхушечных отделах"
+    }
+  }
+}

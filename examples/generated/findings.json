@@ -1,0 +1,109 @@
+{
+  "image_size": [
+    320,
+    256
+  ],
+  "findings": [
+    {
+      "id": "d1",
+      "text_en": "Right pleural effusion.",
+      "kind": "category",
+      "categories": [
+        "pleural_effusion"
+      ],
+      "localization": {
+        "region": "pleura",
+        "side": "right",
+        "zone": "lower"
+      },
+      "support": 1.0,
+      "boxes": [
+        [
+          22,
+          160,
+          128,
+          256
+        ]
+      ]
+    },
+    {
+      "id": "d2",
+      "text_en": "Cardiomegaly.",
+      "kind": "category",
+      "categories": [
+        "cardiomegaly"
+      ],
+      "localization": {
+        "region": "heart",
+        "side": null,
+        "zone": null
+      },
+      "support": 0.125,
+      "boxes": [
+        [
+          96,
+          80,
+          256,
+          224
+        ]
+      ]
+    },
+    {
+      "id": "d3",
+      "text_en": "Scoliosis.",
+      "kind": "category",
+      "categories": [
+        "scoliosis"
+      ],
+      "localization": {
+        "region": "spine",
+        "side": null,
+        "zone": null
+      },
+      "support": 1.0,
+      "boxes": []
+    },
+    {
+      "id": "d4",
+      "text_en": "Unspecified chronic change.",
+      "kind": "other",
+      "categories": [],
+      "localization": {
+        "region": "chest",
+        "side": "right",
+        "zone": null
+      },
+      "support": 0.188,
+      "boxes": [
+        [
+          32,
+          0,
+          128,
+          64
+        ]
+      ]
+    },
+    {
+      "id": "d5",
+      "text_en": "Aortic elongation.",
+      "kind": "category",
+      "categories": [
+        "aortic_elongation"
+      ],
+      "localization": {
+        "region": "aorta",
+        "side": null,
+        "zone": null
+      },
+      "support": 0.5,
+      "boxes": [
+        [
+          144,
+          0,
+          198,
+          80
+        ]
+      ]
+    }
+  ]
+}
